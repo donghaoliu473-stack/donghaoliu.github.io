@@ -1,517 +1,75 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Donghao Liu | Mathematics</title>
-
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      background: #fafafa;
-      color: #293748;
-      font: 16px/1.72 Arial, Helvetica, sans-serif;
-    }
-
-    main {
-      max-width: 920px;
-      margin: 0 auto;
-      padding: 58px 60px;
-      background: white;
-      min-height: 100vh;
-    }
-
-    h1, h2 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-weight: normal;
-    }
-
-    h1 {
-      font-size: 46px;
-      color: #233951;
-      line-height: 1.2;
-      margin: 0 0 8px;
-    }
-
-    h2 {
-      font-size: 25px;
-      color: #233951;
-      margin: 0 0 14px;
-    }
-
-    h3 {
-      font-size: 16px;
-      color: #293748;
-      margin: 0 0 5px;
-    }
-
-    p {
-      margin: 5px 0 12px;
-    }
-
-    a {
-      color: #235f9a;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .intro {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 34px;
-    }
-
-    .bio {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .contact {
-      font-size: 14px;
-      margin: 4px 0 17px;
-      overflow-wrap: anywhere;
-    }
-
-    .email-divider {
-      margin: 0 7px;
-      color: #677789;
-    }
-
-    .cv-link {
-      display: inline-block;
-      margin-top: 3px;
-    }
-
-    .photo {
-      width: 195px;
-      height: 240px;
-      flex-shrink: 0;
-      object-fit: cover;
-      object-position: center top;
-      border-radius: 3px;
-      border: 1px solid #d6dce2;
-    }
-
-    .photo-placeholder {
-      display: none;
-      width: 195px;
-      height: 240px;
-      flex-shrink: 0;
-      align-items: center;
-      justify-content: center;
-      background: #e6ebf1;
-      color: #52677f;
-      font: 44px Georgia, serif;
-    }
-
-    nav {
-      margin-top: 28px;
-      padding: 15px 0;
-      border-top: 1px solid #dfe5eb;
-    }
-
-    nav a {
-      display: inline-block;
-      margin-right: 20px;
-      font-size: 14px;
-    }
-
-    section {
-      padding: 22px 0 27px;
-      border-bottom: 1px solid #dfe5eb;
-    }
-
-    /* EDUCATION */
-
-    .education-item {
-      margin-bottom: 20px;
-    }
-
-    .education-item:last-child {
-      margin-bottom: 0;
-    }
-
-    .education-item h3 {
-      font-size: 17px;
-      margin-bottom: 4px;
-    }
-
-    .education-item p {
-      margin: 3px 0;
-      color: #526174;
-      line-height: 1.65;
-    }
-
-    /* RESEARCH AND CURRENT WORK */
-
-    .work-item {
-      margin-bottom: 24px;
-    }
-
-    .work-item p {
-      margin: 6px 0;
-    }
-
-    /* PUBLICATIONS */
-
-    .reference-list {
-      padding-left: 24px;
-      margin-top: 8px;
-    }
-
-    .reference-list li {
-      margin-bottom: 17px;
-      padding-left: 4px;
-    }
-
-    .reference-status {
-      color: #596c7f;
-    }
-
-    footer {
-      padding-top: 22px;
-      font-size: 13px;
-      color: #758394;
-    }
-
-    /* MOBILE DISPLAY */
-
-    @media (max-width: 640px) {
-      main {
-        padding: 30px 20px;
-      }
-
-      .intro {
-        gap: 15px;
-      }
-
-      h1 {
-        font-size: 34px;
-      }
-
-      .photo,
-      .photo-placeholder {
-        width: 105px;
-        height: 135px;
-      }
-
-      nav a {
-        margin-right: 13px;
-        margin-bottom: 6px;
-      }
-    }
-  </style>
+  <meta name="description" content="Donghao Liu, mathematics undergraduate at UW–Madison. Research in chemical reaction networks, nonlinear dynamical systems and mathematical biology.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
-
 <body>
-
-<main>
-
-  <!-- NAME, CONTACT, CV, PHOTO -->
-
-  <header>
-
-    <div class="intro">
-
-      <div class="bio">
-
-        <h1>Donghao Liu / Dunghau Liou (劉東豪)</h1>
-
-        <div class="contact">
-
-          Contact:
-
-          <a href="mailto:dliu354@wisc.edu">
-            dliu354@wisc.edu
-          </a>
-
-          <span class="email-divider">/</span>
-
-          <a href="mailto:donghaoliu473@gmail.com">
-            donghaoliu473@gmail.com
-          </a>
-
-          <br>
-
-          <a class="cv-link"
-             href="Image/CV/Donghao_Liu_CV.pdf"
-             target="_blank"
-             rel="noopener">
-            My CV
-          </a>
-          <span class="email-divider">|</span>
-          <a href="https://github.com/donghaoliu473-stack" target="_blank" rel="noopener noreferrer">GitHub</a>
-
-        </div>
-
-        <p>
-          <a href="https://math.wisc.edu/">
-            Department of Mathematics
-          </a>
-          <br>
-          <a href="https://www.wisc.edu/">
-            University of Wisconsin–Madison
-          </a>
-        </p>
-
-      </div>
-
-      <!-- PERSONAL PHOTO -->
-
-      <img
-        class="photo"
-        src="Image/9378f964680ec13bbbe9f241ad68f2eb.jpg"
-        alt="Donghao Liu"
-        onerror="
-          this.style.display='none';
-          document.getElementById('photo-fallback').style.display='flex';
-        "
-      >
-
-      <div class="photo-placeholder"
-           id="photo-fallback">
-        DL
-      </div>
-
-    </div>
-
-    <!-- NAVIGATION -->
-
-    <nav aria-label="Sections">
-      <a href="#education">Education</a>
-      <a href="#research">Research Interests</a>
-      <a href="#work">Current Work</a>
-      <a href="#publications">Publications</a>
-      <a href="#activities">Academic Activities</a>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a href="index.html" class="brand"><img src="assets/mark.svg" width="39" height="39" alt="">Donghao Liu</a>
+    <button id="toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span></span></button>
+    <nav id="navigation" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="news.html">News</a>
+        <a href="research.html">Current Work &amp; Research Experience</a>
+        <a href="publications.html">Publications</a>
+        <a href="talks.html">Talks &amp; Posters</a>
+        <a href="notes.html">Notes</a>
+        <a href="teaching.html">Teaching</a>
     </nav>
-
-  </header>
-
-
- 
-<!-- EDUCATION -->
-
-<section id="education">
-
-  <h2>Education</h2>
-
-  <!-- University of Wisconsin–Madison -->
-
-  <div class="education-item">
-
-    <div class="education-header">
-      <h3>
-        <a href="https://www.wisc.edu/">
-          University of Wisconsin–Madison
-        </a>
-      </h3>
-
-      <span class="education-date">
-        September 2025 – May 2027
-      </span>
-    </div>
-
-    <div class="education-details">
-      <div class="education-degree">
-        B.S. in Mathematics
-        (Mathematics for Physical and Biological Sciences)
-      </div>
-
-      <div class="education-location">
-        Madison, WI
-      </div>
-    </div>
-
   </div>
-
-  <!-- Tiangong University -->
-
-  <div class="education-item">
-
-    <div class="education-header">
-      <h3>
-        <a href="https://en.tiangong.edu.cn/">
-          Tiangong University
-        </a>
-      </h3>
-
-      <span class="education-date">
-        September 2023 – June 2025
-      </span>
-    </div>
-
-    <div class="education-details">
-      <div class="education-degree">
-        Mathematics and Applied Mathematics
-      </div>
-
-      <div class="education-location">
-        Tianjin, China
-      </div>
-    </div>
-
-  </div>
-
-</section>
-
-
-  <!-- RESEARCH INTERESTS -->
-
-  <section id="research">
-    <h2>Research Interests</h2>
-    <p>My research interests lie in nonlinear dynamical systems, chemical reaction network theory, and mathematical biology, particularly the relationship between network structure and qualitative dynamical behavior.</p>
-    <p>I am interested in how structural and geometric properties of reaction networks constrain the number, stability, and distribution of positive equilibria, and how they give rise to multistability, oscillations, persistence, and global dynamics. In particular, I study sharp bounds on equilibrium multiplicity and the minimal structural requirements for attaining these bounds.</p>
-    <p>Another direction that interests me is how modifications of network structure, such as reaction deletion, addition, or network coupling, affect dynamical behavior. I am particularly interested in identifying structural conditions under which qualitative properties, including multistability and oscillatory behavior, are preserved or lost, as well as in dynamically equivalent network realizations. One specific question is whether Hopf bifurcations are preserved under reaction deletion.</p>
-    <p>I am also interested in applying nonlinear dynamical systems and network-based methods to mathematical epidemiology, especially information-driven behavioral responses, heterogeneous population movement, epidemic thresholds, and endemic dynamics.</p>
-  </section>
-
-
-  <!-- CURRENT WORK -->
-
-  <section id="work">
-    <h2>Current Work</h2>
-
-    <div class="work-item">
-      <h3>Sharpness of the Equilibrium Bound and Minimal Source Molecularity in Mass-Action (n, n, n−1) Reaction Networks</h3>
-      <p>This project investigates sharp bounds on the number of positive equilibria in stoichiometric compatibility classes of a family of mass-action reaction networks, together with the minimal source molecularity required to attain these bounds. It also examines the stability of positive equilibria and the emergence of multistability.</p>
-      <p><strong>Future directions:</strong> Extend the equilibrium bounds to broader classes of reaction networks, characterize networks attaining the bounds, and investigate how source molecularity and structural constraints influence equilibrium stability and multistability.</p>
-      <p><a href="https://zenodo.org/records/25035331" target="_blank" rel="noopener noreferrer">[Preprint / DOI]</a> <span class="reference-status">Zenodo, 2026</span></p>
-    </div>
-
-    <div class="work-item">
-      <h3>Convex Geometric Criteria for Weighted Horn–Jackson Dissipation</h3>
-      <p>This work studies the existence of positive diagonal weights that make weighted Horn–Jackson functions non-increasing in generalized mass-action systems. It establishes finite convex-geometric criteria under specified assumptions on reaction network structure.</p>
-      <p><strong>Future directions:</strong> Investigate the relationship between weighted dissipation, network geometry, and stability, and explore extensions beyond the structural assumptions of the current results.</p>
-      <p><a href="https://doi.org/10.5281/zenodo.23608863" target="_blank" rel="noopener noreferrer">[Preprint / DOI]</a> <span class="reference-status">Zenodo, 2026</span></p>
-    </div>
-
-    <div class="work-item">
-      <h3>Epidemic Dynamics and Local Spectral Optimization in Metapopulation Networks</h3>
-      <p>This collaborative project studies epidemic dynamics in metapopulation networks with heterogeneous migration and information-induced degree-class heterogeneity, focusing on the relationship between network structure, population movement, and epidemic dynamics.</p>
-      <p class="reference-status">Revised manuscript and response to reviewers submitted to <em>Physica Scripta</em>.</p>
-    </div>
-
-    <div class="work-item">
-      <h3>Evolutionary Origin of <i>dgcY</i> in Halophilic Bacteria</h3>
-      <p>This project investigates the evolutionary origin of <i>dgcY</i> in halophilic bacteria through comparative genomics and phylogenetic analysis. It examines the incongruence between DgcY and 16S rRNA phylogenies, the genomic context of the Doe gene cluster, and the possibility of horizontal gene transfer (HGT).</p>
-      <p class="reference-status">Manuscript in preparation.</p>
-    </div>
-  </section>
-
-
-  <!-- PUBLICATIONS -->
-
-  <section id="publications">
-
-    <h2>Publications, Preprints, and Manuscripts</h2>
-
-    <ol class="reference-list">
-
-      <li>
-        <strong>D. Liu</strong>,
-        "Sharpness of the Equilibrium Bound and Minimal Source Molecularity in Mass-Action (n, n, n−1) Reaction Networks,"
-        <em>Zenodo</em>, Preprint, 2026.
-        <a href="https://doi.org/10.5281/zenodo.25035331" target="_blank" rel="noopener noreferrer">[DOI: 10.5281/zenodo.25035331]</a>
-      </li>
-
-      <li>
-        <strong>D. Liu</strong>,
-
-        "Convex Geometric Criteria for
-        Weighted Horn–Jackson Dissipation,"
-
-        <em>Zenodo</em>,
-        Preprint,
-        2026.
-
-        <a
-          href="https://doi.org/10.5281/zenodo.23608863"
-          target="_blank"
-          rel="noopener noreferrer">
-          [DOI: 10.5281/zenodo.23608863]
-        </a>
-      </li>
-
-      <li>
-        X. Cao,
-        <strong>D. Liu</strong>,
-        T. Zhao, and J. Zhu,
-
-        "Stirling's Formula: An Exploration
-        on Its Theoretical Foundation and
-        Applications,"
-
-        <em>
-          Journal of Physics: Conference Series
-        </em>,
-
-        vol. 3042,
-        no. 1,
-        article 012007,
-        2025.
-
-        <a
-          href="https://doi.org/10.1088/1742-6596/3042/1/012007"
-          target="_blank"
-          rel="noopener">
-          [DOI]
-        </a>
-      </li>
-
-    </ol>
-
-    <h3>Manuscripts</h3>
-    <ol class="reference-list" start="4">
-      <li>
-        H. Chen, <strong>D. Liu</strong>, and M. Liu,
-        "Epidemic Dynamics and Local Spectral Optimization of Heterogeneous Migration in Metapopulation Networks with Information-Induced Degree-Class Heterogeneity,"
-        <em>Provisionally Accepted</em>.
+</header>
+<script src="assets/menu.js"></script>
+<main id="main">
   
-      </li>
-    </ol>
-
+  <section class="hero">
+    <div class="wrap profile">
+      <div class="intro">
+        <p class="eyebrow">Mathematics <span>·</span> UW–Madison</p>
+        <h1>Donghao Liu</h1>
+        <div class="alias"><span lang="zh-Hant">劉東豪</span> <span class="dot">/</span> Dunghau Liou</div>
+        <p class="bio">I’m a senior majoring in mathematics at the <a href="https://www.wisc.edu/">University of Wisconsin–Madison</a>. I study nonlinear dynamics and its applications to biological systems.</p>
+        <div class="contact"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg><div class="emails"><a href="mailto:dliu354@wisc.edu">dliu354@wisc.edu</a><a href="mailto:donghaoliu473@gmail.com">donghaoliu473@gmail.com</a></div></div>
+        <div class="actions">
+          <a class="cv" href="Image/CV/Donghao_Liu_CV.pdf"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v15H5V2h1Zm8 0v6h5M9 12h6m-6 4h6"/></svg><span class="wide">Curriculum vitae</span><span class="short">CV</span></a>
+          <a href="https://github.com/donghaoliu473-stack"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .7a11.55 11.55 0 0 0-3.65 22.5c.57.1.79-.24.79-.55v-2.16c-3.22.7-3.9-1.38-3.9-1.38-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.11-.75.4-1.26.73-1.55-2.57-.29-5.27-1.28-5.27-5.71 0-1.26.45-2.3 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.19a11 11 0 0 1 5.78 0c2.21-1.5 3.18-1.19 3.18-1.19.63 1.59.23 2.77.11 3.06.74.8 1.19 1.84 1.19 3.1 0 4.44-2.7 5.41-5.28 5.7.41.36.79 1.06.79 2.14v3.2c0 .31.2.66.8.55A11.55 11.55 0 0 0 12 .7Z"/></svg>GitHub</a>
+          <a href="https://orcid.org/0009-0004-1152-3410"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10.6"/><path d="M7.6 10v7m3.4-9v9h2a4.5 4.5 0 0 0 0-9h-2Z"/><circle fill="currentColor" stroke="none" cx="7.6" cy="7" r="1"/></svg>ORCID</a>
+        </div>
+      </div>
+      <div class="portrait"><img width="1015" height="1280" src="Image/9378f964680ec13bbbe9f241ad68f2eb.jpg" alt="Donghao Liu standing by a window overlooking a city"></div>
+    </div>
   </section>
-
-
-  <!-- ACADEMIC ACTIVITIES -->
-
-  <section id="activities">
-
-    <h2>Academic Activities</h2>
-
-    <ul>
-      <li>
-        Undergraduate Mathematics Symposium
-        (UMS), 2026 — Poster
-      </li>
+  <div class="wrap homecols">
+    <section>
+      <h2>Research interests</h2>
+      <ul class="areas"><li><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 7 10-4 5 11-10 6-5-13 15 7M10 20l5-17"/><circle fill="white" cx="5" cy="7" r="2.35"/><circle fill="white" cx="15" cy="3" r="2.35"/><circle fill="white" cx="20" cy="14" r="2.35"/><circle fill="white" cx="10" cy="20" r="2.35"/></svg><h3>Chemical reaction network theory</h3></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 19C6 12 13 2 19 4S21 16 16 19 1 21 4 12 16 1 18 10 11 20 9 14 14 8 14 12"/></svg><h3>Nonlinear dynamical systems</h3></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2c0 11 14 9 14 20M19 2c0 11-14 9-14 20M6 5h12M6 19h12M8 8h8M8 16h8"/></svg><h3>Mathematical biology</h3></li></ul>
+      <div class="links"><a href="research.html">Current Work</a><a href="experience.html">Research Experience</a></div>
+    </section>
+    <section>
+      <h2>Recent news</h2>
+      <ul class="news">
+      <li><span class="date">Dec 15, 2026</span><div>I posted a revised <a href="https://doi.org/10.5281/zenodo.25259822">preprint on equilibrium bounds</a> and minimal source molecularity in mass-action networks.</div></li>
+      <li><span class="date">Dec 11, 2026</span><div>I updated my preprint on <a href="https://doi.org/10.5281/zenodo.23608862">weighted Horn–Jackson functions</a> in generalized mass-action systems.</div></li>
+      <li><span class="date">Nov 14, 2026</span><div>I presented a <a href="talks.html">poster on weighted Horn–Jackson dissipation</a> at the University of Illinois Chicago.</div></li>
     </ul>
-
-  </section>
-
-
-  <!-- FOOTER -->
-
-  <footer>
-    Donghao Liu · University of Wisconsin–Madison
-  </footer>
-
+      <div class="links"><a href="news.html">All news</a></div>
+    </section>
+  </div>
 </main>
-
+<footer>
+  <div class="wrap foot">
+    <span>Donghao Liu <span class="dot">·</span> UW–Madison</span>
+    <div><a href="mailto:dliu354@wisc.edu">dliu354@wisc.edu</a><a href="mailto:donghaoliu473@gmail.com">donghaoliu473@gmail.com</a><a href="Image/CV/Donghao_Liu_CV.pdf">CV (PDF)</a></div>
+  </div>
+</footer>
 </body>
 </html>
